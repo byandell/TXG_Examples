@@ -23,12 +23,16 @@ which is associated with the
 
 ## Intros and Useful sites
 
+* [Tribal Exchange Network Group (TXG)](https://www.tribalexchangenetwork.org/)
+  * [Tribal Exchange Network Conference (TENC)](https://sites.google.com/view/2027tenc)
 * [Intro to R (Karl Broman)](https://kbroman.org/datacarpentry_R_2016-08-23/01-intro-to-R.html)
 * [Document Tools](https://byandell.github.io/DocumentTools/)
   * [R Language](https://byandell.github.io/Documentation/R/)
     * [Curate R Data](https://byandell.github.io/DocumentTools/R/curate/)
+  * [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html)
   * [Quarto](https://byandell.github.io/DocumentTools/quarto/)
     * [Quarto Guide: Figures](https://quarto.org/docs/authoring/figures.html)
+* [TCUP-Hub Notes](https://github.com/byandell/TCUP_Hub)
 * [Mark Nepf Code Vignettes](https://marknepf.github.io/code/)
  ([source](https://github.com/MarkNepf/marknepf.github.io))
   * [For Loops (Mark Nepf)](https://marknepf.github.io/code/r_vignettes/nepf_for_loops.html)
