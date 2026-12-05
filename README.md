@@ -25,6 +25,7 @@ which is associated with the
 
 * [Tribal Exchange Network Group (TXG)](https://www.tribalexchangenetwork.org/)
   * [Tribal Exchange Network Conference (TENC)](https://sites.google.com/view/2027tenc)
+  * [TXG GitHub](https://github.com/tribalxg)
 * [Intro to R (Karl Broman)](https://kbroman.org/datacarpentry_R_2016-08-23/01-intro-to-R.html)
 * [Document Tools](https://byandell.github.io/DocumentTools/)
   * [R Language](https://byandell.github.io/Documentation/R/)
