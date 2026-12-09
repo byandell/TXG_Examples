@@ -14,6 +14,7 @@ GitHub repo
 which is associated with the
 [ESIIL Stars Program](https://esiil.org/esiil-stars).
 
+* [GitHub and Quarto TXG Session](#github-and-quarto-txg-session)
 * [Intros and Useful Sites](#intros-and-useful-sites)
 * [Examples](#examples)
 * [Dates and Times](#dates-and-times)
