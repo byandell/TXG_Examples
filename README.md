@@ -1,6 +1,6 @@
 # Tribal Exchange Examples
 
-This repo has a collection of shortexamples inspired by monthly sessions of the
+This repo has a collection of short examples inspired by monthly sessions of the
 [Tribal Exchange Network Group](https://www.tribalexchangenetwork.org/),
 which meets mid-day on the 3rd Thursday of the month.
 They have a collection of
@@ -20,6 +20,25 @@ which is associated with the
 * [General R and Coding Resources](#general-r-and-coding-resources)
 
 ---
+
+## GitHub and Quarto TXG Session
+
+Lydia Scheer asked me to consider hosting a TXG session on GitHub and Quarto.
+I will to draw on
+[Document Tools](https://byandell.github.io/DocumentTools/)
+to share ideas and spark conversation, welcoming questions at all points.
+These topics are interrelated and could be addressed together or separately depending on needs and wishes.
+
+I can start with how to
+[Share Projects with GitHub](https://byandell.github.io/DocumentTools/github/).
+This could include helping people get on board, create a portfolio, and use GitHub to manage a folder of work as a saved (backed up and version controlled) repository.
+
+[Quarto Documents](https://byandell.github.io/DocumentTools/quarto/)
+extend markdown, which is a simple-to-learn way to format documents with sections, tables, embed images and more.
+Quarto is a modest but important improvement over
+[Rmarkdown](https://rmarkdown.rstudio.com/).
+For instance, Quarto can be used to create slide decks.
+Rather than lecture on Quarto, it probably makes sense to respond to questions that arise.
 
 ## Intros and Useful sites
 
