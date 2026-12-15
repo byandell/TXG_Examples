@@ -50,7 +50,7 @@ Rather than lecture on Quarto, it probably makes sense to respond to questions t
 * [Document Tools](https://byandell.github.io/DocumentTools/)
   * [R Language](https://byandell.github.io/Documentation/R/)
     * [Curate R Data](https://byandell.github.io/DocumentTools/R/curate/)
-  * [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html)
+  * [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed/)
   * [Quarto](https://byandell.github.io/DocumentTools/quarto/)
     * [Quarto Guide: Figures](https://quarto.org/docs/authoring/figures.html)
 * [TCUP-Hub Notes](https://github.com/byandell/TCUP_Hub)
@@ -58,8 +58,8 @@ Rather than lecture on Quarto, it probably makes sense to respond to questions t
  ([source](https://github.com/MarkNepf/marknepf.github.io))
   * [For Loops (Mark Nepf)](https://marknepf.github.io/code/r_vignettes/nepf_for_loops.html)
     * see more on alternatives to `for` loops in
-    [Examples Using for and apply](https://byandell.github.io/DocumentTools/R/curate/applyExample.html) and
-    [Tidyverse Split-Apply-Combine Example](https://byandell.github.io/DocumentTools/R/curate/tidyverse.html)
+    [Examples Using for and apply](https://byandell.github.io/DocumentTools/R/curate/applyExample/) and
+    [Tidyverse Split-Apply-Combine Example](https://byandell.github.io/DocumentTools/R/curate/tidyverse/)
   
 ## Examples
 
