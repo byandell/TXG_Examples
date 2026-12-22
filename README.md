@@ -50,7 +50,7 @@ Rather than lecture on Quarto, it probably makes sense to respond to questions t
 * [Document Tools](https://byandell.github.io/DocumentTools/)
   * [R Language](https://byandell.github.io/Documentation/R/)
     * [Curate R Data](https://byandell.github.io/DocumentTools/R/curate/)
-  * [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed/)
+  * [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/pages/embed/)
   * [Quarto](https://byandell.github.io/DocumentTools/quarto/)
     * [Quarto Guide: Figures](https://quarto.org/docs/authoring/figures.html)
 * [TCUP-Hub Notes](https://github.com/byandell/TCUP_Hub)
